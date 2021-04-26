@@ -1,6 +1,6 @@
 Welcome to the Wiki page of the Gambio module for Mollie.
 
-Here we will guide you through the details of the Mollie OroCommerce integration.
+Here we will guide you through the details of the Mollie Gambio integration.
 
 ## Installation
 - [Installation and setup](Installation-and-setup)
