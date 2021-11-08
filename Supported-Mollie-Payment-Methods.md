@@ -10,6 +10,7 @@ Mollie Gambio module supports the following payment methods:
 * SOFORT Banking
 * Belfius Pay Button
 * SEPA Direct Debit
+* Klarna Pay now.
 * Klarna Pay later.
 * Klarna Slice it.
 * Gift cards
