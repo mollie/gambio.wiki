@@ -3,7 +3,7 @@ Welcome to the Wiki page of the Gambio module for Mollie.
 Here we will guide you through the details of the Mollie Gambio integration.
 
 ## Installation
-- [Installation and setup](Installation-and-setup)
+- [Installation and setup](https://help.mollie.com/hc/en-us/articles/12747493601426-Gambio-Install-and-connect)
 
 ## Configuration
 - [Module Configuration](Module-Configuration)
