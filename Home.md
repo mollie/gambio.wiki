@@ -1,3 +1,7 @@
+Welcome to the Wiki page of the Gambio module for Mollie.
+
+Here we will guide you through the details of the Mollie Gambio integration.
+
 ## Get started
 - [Available payment methods](https://help.mollie.com/hc/en-us/articles/12747547725586-Gambio-Available-payment-methods)
 - [Features](https://help.mollie.com/hc/en-us/articles/12747547760530-Gambio-Features)
